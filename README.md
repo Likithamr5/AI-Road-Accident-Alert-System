@@ -11,7 +11,7 @@ A low-cost IoT prototype that detects road accidents, sends the location to emer
 - Drowsiness detection from eye closure, yawning and head nodding
 - Fatigue alert after 3 warnings in 10 minutes
 
-![Telegram alerts](images/Telegram-alerts.jpeg)
+![Telegram alerts](images/Telegram-alert.jpeg)
 
 ## Hardware
 ESP32 DevKit, MPU6050, NEO-6M GPS, passive buzzer, 3 LEDs, 2 push buttons, Li-ion battery with T6845-C module, laptop with webcam.
